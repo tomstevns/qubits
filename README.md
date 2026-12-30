@@ -1,3 +1,25 @@
+# qubits
+
+## Overview
+
+Historical Phase 1 Soft Spaces research and open-system simulation material.
+
+## Repository Structure
+
+`experiments/`, `documentation/`, research PDFs.
+
+## Getting Started
+
+Inspect the source material and existing instructions. Execution and dependencies have not been independently verified in this documentation review.
+
+## Project Status and Limitations
+
+Historical research snapshot. Later work is documented in [soft-spaces-research](https://github.com/tomstevns/soft-spaces-research).
+
+## References and Attribution
+
+Original documentation is retained below as historical context, including original credits and reported results.
+
 # AI-Driven Discovery of Physics-Native Quantum Information Units
 
 # Soft Spaces
@@ -95,3 +117,4 @@ This reduces two common pitfalls:
 
 
 ---
+
